@@ -6,10 +6,23 @@
    ╰─────────────────────────────────────────────╯
 ```
 
+<div align="center">
+
+# 🌐 [**PatchMyDay.dev**](https://patchmyday.dev) ← my main portfolio lives here
+
+[![Visit PatchMyDay](https://img.shields.io/badge/🚀_Visit-patchmyday.dev-7C3AED?style=for-the-badge&labelColor=000000)](https://patchmyday.dev)
+
+*everything i build, write, and break — in one place.*
+
+---
+
+</div>
+
 petroleum eng → geophysics → cs → security. now: WAF engineer, building **hermes**, an agent platform that lives on a tiny VPS and runs my entire workflow. opinions are my own.
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/-Portfolio-7C3AED?style=flat-square&logo=internetexplorer&logoColor=white)](https://patchmyday.dev)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jason13337/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jasonhz227@gmail.com)
 [![Medium](https://img.shields.io/badge/-Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@jasonhz227)
@@ -90,10 +103,11 @@ study:
 
 i answer telegram fastest. but email, linkedin, smoke signal, all work.
 
+- 🌐 **[patchmyday.dev](https://patchmyday.dev)** — main portfolio
 - 📧 jasonhz227@gmail.com
 - 💼 [linkedin/jason13337](https://www.linkedin.com/in/jason13337/)
 - ✍️  [medium/@jasonhz227](https://medium.com/@jasonhz227)
-- 🌐 [aws-aicd.com](https://www.aws-aicd.com/) (i maintain this)
+- 🤝 [aws-aicd.com](https://www.aws-aicd.com/) (i maintain this)
 
 ---
 
